@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "HikeMate Trek 750",
+    "brand": "HikeMate",
+    "capacity_ml": 750,
+    "material": "Stainless Steel",
+    "isInsulated": true,
+    "color": "Matte Forest Green",
+    "price_usd": 29.99,
+    "stock": 24,
+    "rating": 4.6,
+    "features": ["double-wall vacuum", "leak-proof cap", "wide mouth"],
+    "imageUrl": "https://example.com/images/hikemate-trek-750.jpg"
+  },
+  {
+    "id": 2,
+    "name": "AquaFlow Sport 500",
+    "brand": "AquaFlow",
+    "capacity_ml": 500,
+    "material": "BPA-free Tritan",
+    "isInsulated": false,
+    "color": "Translucent Blue",
+    "price_usd": 12.5,
+    "stock": 58,
+    "rating": 4.2,
+    "features": ["push-pull sport cap", "dishwasher safe", "lightweight"],
+    "imageUrl": "https://example.com/images/aquaflow-sport-500.jpg"
+  },
+  {
+    "id": 3,
+    "name": "PureSip Glass 600",
+    "brand": "PureSip",
+    "capacity_ml": 600,
+    "material": "Tempered Glass with Silicone Sleeve",
+    "isInsulated": false,
+    "color": "Clear with Gray Sleeve",
+    "price_usd": 22.0,
+    "stock": 15,
+    "rating": 4.4,
+    "features": ["taste-neutral glass", "silicone grip", "wide mouth for ice"],
+    "imageUrl": "https://example.com/images/puresip-glass-600.jpg"
+  },
+  {
+    "id": 4,
+    "name": "ChillPro 1000",
+    "brand": "ChillPro",
+    "capacity_ml": 1000,
+    "material": "Stainless Steel",
+    "isInsulated": true,
+    "color": "Polar Silver",
+    "price_usd": 39.0,
+    "stock": 8,
+    "rating": 4.8,
+    "features": ["keeps cold 24h / hot 12h", "built-in tea/fruit infuser", "car cup compatible"],
+    "imageUrl": "https://example.com/images/chillpro-1000.jpg"
+  },
+  {
+    "id": 5,
+    "name": "PocketHydro 350",
+    "brand": "PocketHydro",
+    "capacity_ml": 350,
+    "material": "Collapsible Silicone",
+    "isInsulated": false,
+    "color": "Sunset Orange",
+    "price_usd": 9.99,
+    "stock": 120,
+    "rating": 4.0,
+    "features": ["foldable for travel", "lightweight", "BPA-free"],
+    "imageUrl": "https://example.com/images/pockethydro-350.jpg"
+  }
+]
